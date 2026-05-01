@@ -1,0 +1,52 @@
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.site-container {
+    display: flex;
+    justify-content: center;
+    max-width: 1024px;
+    height: 100vh;
+    margin: 0 auto;
+    background-color: rgb(169, 241, 241);
+}
+
+.weather-block {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.input-container {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.latitude,
+.longitude {
+    width: 50%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+}
+
+.sumbit {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.sumbit:hover {
+    cursor: pointer;
+    color: #ffffff;
+    background-color: rgb(74, 88, 251);
+}
+
+.sumbit:active {
+    transform: scale(0.9);
+}
